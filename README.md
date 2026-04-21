@@ -1,4 +1,4 @@
-![Wizardwerks Enterprise Labs](https://img.shields.io/badge/Wizardwerks-Enterprise%20Labs-ffd000?style=flat-square)
+![Wizardwerks Games](banner.png)
 
 **By Wizardwerks Enterprise Labs**
 
@@ -25,12 +25,12 @@ Built with Python, Flask, and vanilla HTML/CSS/JS.
 
 ---
 
-### 🧙 [Wizardwerks Game](https://github.com/JMitchTech/guessing-game)
-The one that started it all. A simple Python number guessing game — the first
+### 🧙 [Wizardwerks Game](https://github.com/JMitchTech/guessing-game) — [![Play Now](https://img.shields.io/badge/Play%20Now-Live%20Demo-ff8c00?style=flat-square)](https://guessinggame.up.railway.app)
+The one that started it all. A Python number guessing game — the first
 line of code written under the Wizardwerks name. Small, humble, and part of
 the story.
 
-Built with pure Python.
+Built with Python and Streamlit.
 
 ---
 
@@ -38,6 +38,7 @@ Built with pure Python.
 
 ![Python](https://img.shields.io/badge/Python-ffd000?style=flat-square&logo=python&logoColor=black)
 ![Flask](https://img.shields.io/badge/Flask-ff8c00?style=flat-square&logo=flask&logoColor=black)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
 ![Railway](https://img.shields.io/badge/Railway-0B0D0E?style=flat-square&logo=railway&logoColor=white)
 
 ---
@@ -46,7 +47,3 @@ Built with pure Python.
 
 Wizardwerks Games is one branch of a larger portfolio. The same builder,
 the same standards, different domains.
-
----
-
-*Built by Wizardwerks Enterprise Labs*
